@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marina Hotel</title>
+    <!-- Aos cdns -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Owl carousel cdn ------------>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- Owl carousel cdn end------------>
+
+     <!-- fontAwesome link start------------------------->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+     <!-- fontAwesome end ------------------------------->
+
+     <!-- css link ------------------->
+    <link rel="stylesheet" href="style.css">
+<!-- bootstrap icon cdn --------------------------------------->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+    <!-- bootstrap link ---------------->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+   </head>
+  <body>
+    <!-- header start----------------------->
+    <!-- header standard room -->
+ <div class="contact-header">
+    <!-- Social icon top ----------------------->
+ <div class="social-menu">
+   <ul>
+             <li><a href="https://www.facebook.com" target="blank"><i class="bi bi-facebook"></i></a></i>
+             <li><a href="https://www.instagram.com" target="blank"><i class="bi bi-instagram"></i></a></li>
+             <li><a href="https://www.linkedin.com" target="blank"><i class="bi bi-linkedin"></i></a></li>
+             <li><a href="https://www.spotify.com"><i class="bi bi-twitter"></i></a></li>
+         </ul>
+     </div>
+       <!-- Navbar start----------------------->
+      <nav>
+         <div class="logo">Marina Hotel</div>
+         <label for="btn" class="icon">
+           <span class="fa fa-bars"></span>
+         </label>
+         <input type="checkbox" id="btn">
+         <ul>
+          <li><a href="index.html">Home</a></li>
+           <li>
+             <label for="btn-1" class="show">Rooms & Suites <i class="bi bi-chevron-down"></i></label>
+             <a href="#intro">Rooms & Suites <i class="bi bi-chevron-down"></i></a>
+             <input type="checkbox" id="btn-1">
+             <ul>
+              <li><a href="standard.html">Standard</a></li>
+              <li><a href="deluxe.html">Deluxe</a></li>
+              <li><a href="executive.html">Executive</a></li>
+              <li><a href="luxury.html">Luxury</a></li>
+             </ul>
+           </li>
+           <li>
+             <label for="btn-2" class="show">Events & Celebrations <i class="bi bi-chevron-down"></i></label>
+             <a href="#">Events & Celebrations <i class="bi bi-chevron-down"></i></a>
+             <input type="checkbox" id="btn-2">
+             <ul>
+               <li><a href="meeting.html">Metting&Events</a></li>
+               <li><a href="#">Wedding & Celebrations</a></li>
+             </ul>
+           </li>
+           <li><a href="offer.html">Offers</a></li>
+           <li><a href="contact.html">Contact</a></li>
+         </ul>
+       </nav>
+
+        <!-- Enquire-form -->
+  <section id="contact">
+  
+    <h1 class="section-header">Contact</h1>
+    
+    <div class="contact-wrapper">
+    
+    <!-- Left contact page --> 
+      
+      <form id="contact-form" class="form-horizontal" role="form">
+         
+        <div class="form-group">
+          <div class="col-sm-12">
+            <input type="text" class="form-control" id="name" placeholder="NAME" name="name" value="" required>
+          </div>
+        </div>
+  
+        <div class="form-group">
+          <div class="col-sm-12">
+            <input type="email" class="form-control" id="email" placeholder="EMAIL" name="email" value="" required>
+          </div>
+        </div>
+  
+        <textarea class="form-control" rows="10" placeholder="MESSAGE" name="message" required></textarea>
+        
+        <button class="btn btn-primary send-button" id="submit" type="submit" value="SEND">
+          <div class="alt-send-button">
+            <i class="fa fa-paper-plane"></i><span class="send-text">SEND</span>
+          </div>
+        
+        </button>
+        
+      </form>
+      
+    <!-- Left contact page --> 
+      
+        <div class="direct-contact-container">
+  
+          <ul class="contact-list">
+            <li class="list-item"><i class="fa fa-map-marker fa-2x"><span class="contact-text place">City, State</span></i></li>
+            
+            <li class="list-item"><i class="fa fa-phone fa-2x"><span class="contact-text phone"><a href="tel:1-212-555-5555" title="Give me a call">(212) 555-2368</a></span></i></li>
+            
+            <li class="list-item"><i class="fa fa-envelope fa-2x"><span class="contact-text gmail"><a href="mailto:#" title="Send me an email">hitmeup@gmail.com</a></span></i></li>
+            
+          </ul>
+  
+          <hr>
+          <ul class="social-media-list">
+            <li><a href="https://www.facebook.com"  class="contact-icon">
+              <i class="bi bi-facebook" ></i></a>
+            </li>
+            <li><a href="https://www.facebook.com"  class="contact-icon">
+              <i class="bi bi-whatsapp" ></i></a>
+            </li>
+            <li><a href="https://www.facebook.com"  class="contact-icon">
+              <i class="bi bi-twitter" ></i></a>
+            </li>
+            <li><a href="https://www.facebook.com"  class="contact-icon">
+              <i class="bi bi-instagram" ></i></a>
+            </li>       
+          </ul>
+          <hr>
+  
+          <div class="copyright">&copy; ALL OF THE RIGHTS RESERVED BY MARINA </div>
+  
+        </div>
+      
+    </div>
+    
+  </section>  
+
+
+  <!-- footer design ---------------------------------->
+<footer class="footer">
+    <div class="container-footer">
+        <div class="row-footer">
+            <div class="footer-col">
+                <h4>company</h4>
+                <ul>
+                    <li><a href="#">about us</a></li>
+                    <li><a href="#">our services</a></li>
+                    <li><a href="#">privacy policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Room & Suit</a></li>
+                    <li><a href="#">Events & Celebrations</a></li>
+                    <li><a href="#">Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="#">Alhafeez Suites Gulberg 2  Lahore, Pakistan</a></li>
+                    <li><a href="#">0464807466</a></li>
+                    <li><a href="#">Info@Marina Hotels</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>follow us</h4>
+                <div class="social-links">
+                    <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.facebook.com"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.facebook.com"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+</body>
+</html>
